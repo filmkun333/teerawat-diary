@@ -1,0 +1,10 @@
+หัวข้อที่เรียน 
+- การแยกbranchและการmerge
+สิ่งที่ได้เรียนรู้
+- git merge 
+
+สิ่งที่ยังสงสัย
+การใช่งานgit merge
+
+
+#### Learning diary weel

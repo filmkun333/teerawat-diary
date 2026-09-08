@@ -1,0 +1,10 @@
+หัวข้อที่เรียน 
+- การแยกbranch
+สิ่งที่ได้เรียนรู้
+- git branch
+
+สิ่งที่ยังสงสัย
+การใช่งานgit branch
+
+
+#### Learning diary weel
